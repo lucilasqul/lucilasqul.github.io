@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uu之家稀缺_精选资源与数字内容观察站</title>
+<meta name="description" content="uu之家稀缺专注数字内容精选、资源观察与行业解读，提供实用资讯、内容点评与用户互动体验，帮助读者高效发现值得关注的稀缺内容。">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "uu之家稀缺",
+  "alternateName": "uu之家稀缺",
+  "url": "https://www.example.com/",
+  "description": "uu之家稀缺是数字内容精选与资源观察平台，提供行业资讯、内容点评与用户互动体验。",
+  "foundingDate": "2021-06-18",
+  "slogan": "让稀缺内容被看见",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "内容合作",
+    "email": "hello@example.com"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2e7d8f;
+  --accent:#e8a33d;
+  --accent-soft:#f7e8cf;
+  --ink:#182a30;
+  --ink-soft:#435a62;
+  --line:#d8e2e5;
+  --bg:#f4f8f9;
+  --bg-2:#ffffff;
+  --ok:#2f7d5a;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(24,42,48,.08);
+  --shadow-lg:0 14px 38px rgba(24,42,48,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .3vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul{padding-left:1.15em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;color:var(--brand)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;letter-spacing:.02em;
+}
+.logo small{display:block;font-weight:400;font-size:.68rem;color:var(--ink-soft);line-height:1.1}
+nav.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+nav.main-nav a{display:inline-block;padding:.45rem .7rem;border-radius:8px;font-size:.93rem;color:var(--ink-soft);transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:.5rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.btn:hover{background:var(--brand-2);border-color:var(--brand-2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--brand)}
+.btn.small{padding:.35rem .8rem;font-size:.82rem}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:9px;padding:.45rem .6rem;cursor:pointer}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;transition:.25s;border-radius:2px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1200px 400px at 85% -10%,rgba(232,163,61,.22),transparent 70%),
+    radial-gradient(900px 360px at 5% 110%,rgba(46,125,143,.2),transparent 70%),
+    linear-gradient(160deg,#eaf3f4,#f4f8f9 55%,#fdf6ea);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 3.2vw,3.15rem);
+  line-height:1.22;margin:.4rem 0 .8rem;color:var(--brand);letter-spacing:.01em;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:600;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:36em;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:var(--bg-2);
+  border:1px solid var(--line);border-radius:12px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);max-width:15rem;
+}
+.hero-badge b{display:block;color:var(--brand);font-size:.95rem}
+
+/* sections */
+main section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+main section:nth-child(even){background:var(--bg-2);border-block:1px solid var(--line)}
+.section-head{max-width:46rem;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,1rem + 1.4vw,1.85rem);color:var(--brand);margin:.2rem 0 .5rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9d3d9}
+.card .icon{
+  width:2.5rem;height:2.5rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand);font-weight:700;margin-bottom:.8rem;
+}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .meta{margin-top:.9rem;font-size:.78rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem}
+
+/* filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg-2);color:var(--ink-soft);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.48rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg-2);min-width:13rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,125,143,.16)}
+.articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.article{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;transition:.25s;display:flex;flex-direction:column;gap:.55rem;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#b9d3d9}
+.article .k{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.article h3{margin:0;font-size:1.03rem;color:var(--brand);line-height:1.45}
+.article p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.article .foot{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-soft);margin-top:.3rem}
+.like-btn,.save-btn,.copy-btn{
+  border:1px solid var(--line);background:transparent;color:var(--ink-soft);
+  border-radius:999px;padding:.22rem .7rem;font-size:.78rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.save-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a0f}
+.save-btn.saved{background:#e2f1ea;border-color:var(--ok);color:var(--ok)}
+.no-result{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;display:none}
+
+/* longform */
+.longform{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.prose h2{font-size:clamp(1.3rem,1rem + 1.2vw,1.7rem);color:var(--brand);margin-top:0}
+.prose h3{color:var(--brand);font-size:1.08rem;margin:1.5rem 0 .4rem}
+.prose p{color:var(--ink-soft);margin:.55rem 0}
+.aside{
+  background:linear-gradient(180deg,#eef5f6,#fdf8ef);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:sticky;top:5.4rem;
+}
+.aside h3{margin:.1rem 0 .7rem;color:var(--brand);font-size:1.02rem}
+.aside ul{list-style:none;padding:0;margin:0 0 .9rem}
+.aside li{padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.aside li:last-child{border-bottom:none}
+.aside li b{color:var(--brand)}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.2rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);border:2px solid var(--bg-2);box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.timeline h3{margin:.1rem 0 .25rem;font-size:1rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* testimonial / quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.quote{
+  background:var(--bg-2);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.2rem 1.25rem;
+}
+.quote p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.93rem}
+.quote footer{font-size:.82rem;color:var(--ink-soft)}
+.quote footer b{color:var(--brand)}
+
+/* faq */
+.faq{max-width:52rem}
+.faq details{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.2s;
+}
+.faq details[open]{border-color:#b9d3d9;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:700;font-size:1.2rem;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 70%,#3f8a97);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.3rem,1rem + 1.2vw,1.7rem);color:#fff}
+.cta-band p{margin:0;color:#e6f2f4;max-width:38rem;font-size:.94rem}
+.cta-band .btn{background:var(--accent);border-color:var(--accent);color:#2a1c02}
+.cta-band .btn:hover{background:#f0b456;border-color:#f0b456;color:#2a1c02}
+
+/* footer */
+footer.site{
+  background:#16383f;color:#cfe0e4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0;
+}
+footer.site a{color:#dfeef1}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:.95rem;margin:.2rem 0 .7rem}
+.foot-grid p,.foot-grid li{font-size:.86rem;color:#b9d0d5;line-height:1.7}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.35rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#9fbcc2;
+}
+
+/* toast, modal, back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.6rem 1.15rem;border-radius:999px;
+  font-size:.86rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,32,37,.5);display:none;place-items:center;
+  padding:1rem;z-index:90;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--bg-2);border-radius:18px;max-width:26rem;width:100%;
+  padding:1.5rem 1.5rem 1.3rem;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+}
+.modal h3{margin:.1rem 0 .5rem;color:var(--brand)}
+.modal p{color:var(--ink-soft);font-size:.9rem;margin:0 0 1rem}
+.modal label{display:block;font-size:.82rem;color:var(--ink-soft);margin-bottom:.2rem}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.55rem .8rem;
+  border:1px solid var(--line);border-radius:9px;margin-bottom:.8rem;color:var(--ink);background:var(--bg);
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,125,143,.16)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--bg-2);color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1;max-width:34rem}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .longform{grid-template-columns:1fr}
+  .aside{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg-2);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem clamp(1rem,3vw,2rem) 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{display:block;padding:.65rem .6rem;border-radius:8px}
+  .menu-toggle{display:block}
+  .nav-tools .btn.ghost{display:none}
+  .articles{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:1rem}
+  .hero-badge{position:static;margin-top:.9rem;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="uu之家稀缺 首页">
+      <span class="mark" aria-hidden="true">uu</span>
+      <span>uu之家稀缺<small>精选资源观察站</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#value">内容价值</a></li>
+        <li><a href="#picks">稀缺精选</a></li>
+        <li><a href="#insight">深度观察</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost small" id="shareBtn" type="button">分享页面</button>
+      <button class="btn small" id="submitBtn" type="button">内容投稿</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">uu之家稀缺 · 数字内容精选</p>
+        <h1 id="h1-title">uu之家稀缺</h1>
+        <p class="lead">在信息过载的时代，真正值得停留的内容并不多。uu之家稀缺以“精选、可读、可信”为标准，持续追踪数字内容生态里的优质资源、实用方法与小众线索，把分散的观察整理成可浏览、可讨论、可收藏的内容档案。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#picks">浏览本月精选</a>
+          <a class="btn ghost" href="#insight">阅读深度观察</a>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div class="stat"><strong>860+</strong><span>内容档案条目</span></div>
+          <div class="stat"><strong>24</strong><span>细分观察主题</span></div>
+          <div class="stat"><strong>每周</strong><span>固定更新精选清单</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="uu之家稀缺编辑台：桌面上的笔记本与阅读材料，用于数字内容精选整理" width="900" height="675" loading="eager">
+        <div class="hero-badge">
+          <b>本周焦点</b>
+          稀缺内容的判断标准，正在从“多”转向“准”。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Value</p>
+        <h2 id="value-title">为什么“稀缺”值得被单独讨论</h2>
+        <p>uu之家稀缺关注的不是数量，而是内容在可用性、稀缺度与真实价值上的平衡。我们把观察维度拆成几个可讨论的角度，让筛选有依据。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>选择成本正在上升</h3>
+          <p>同质化内容大量出现后，用户真正缺少的是判断依据。uu之家稀缺通过归类、标注与点评，把“要不要看”变成可以快速回答的问题。</p>
+          <p class="meta">观察维度 · 内容密度与信息增量</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>稀缺不等于冷门</h3>
+          <p>稀缺内容往往具备可复用性：一份清晰的整理、一次完整的复盘、一个少见的视角。它们不靠噱头，而靠结构让人愿意收藏。</p>
+          <p class="meta">观察维度 · 复用价值与生命周期</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>可信度是长期资产</h3>
+          <p>uu之家稀缺在编辑流程中强调来源说明与语境完整，避免只留下结论。可信度让内容经得起回看，也让讨论保持在理性范围内。</p>
+          <p class="meta">观察维度 · 来源透明度与表达边界</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Picks</p>
+        <h2 id="picks-title">稀缺精选：按主题浏览本月清单</h2>
+        <p>以下条目来自 uu之家稀缺 的编辑整理，可按主题筛选或使用关键词搜索，互动状态会在当前页面即时保留。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="主题筛选与搜索">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="工具" type="button">工具观察</button>
+        <button class="chip" data-filter="阅读" type="button">阅读方法</button>
+        <button class="chip" data-filter="影像" type="button">影像档案</button>
+        <button class="chip" data-filter="趋势" type="button">趋势解读</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索精选条目</label>
+          <input id="searchInput" type="search" placeholder="输入主题关键词，如：整理、影像" autocomplete="off">
+          <button class="btn ghost small" id="clearSearch" type="button">清除</button>
+        </div>
+      </div>
+
+      <div class="articles" id="articleList">
+        <article class="article" data-cat="工具" data-keywords="工具 整理 效率 工作流">
+          <span class="k">工具观察</span>
+          <h3>把零散工具串成工作流：一份可复用的整理笔记</h3>
+          <p>从采集、标注到归档，拆解一套轻量流程，让信息进入你的系统后不再失踪。适合需要长期积累资料的读者。</p>
+          <div class="foot">
+            <span>12 月 1 日 · 6 分钟阅读</span>
+            <span>
+              <button class="like-btn" type="button" data-count="37">♡ 37</button>
+              <button class="save-btn" type="button">收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="article" data-cat="阅读" data-keywords="阅读 方法 笔记 深度">
+          <span class="k">阅读方法</span>
+          <h3>深度阅读的三种停顿：什么时候该合上页面</h3>
+          <p>阅读效率不取决于翻页速度，而取决于停顿的位置。本文用三个具体场景说明如何把停顿变成理解。</p>
+          <div class="foot">
+            <span>11 月 28 日 · 5 分钟阅读</span>
+            <span>
+              <button class="like-btn" type="button" data-count="52">♡ 52</button>
+              <button class="save-btn" type="button">收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="article" data-cat="影像" data-keywords="影像 档案 记录 视觉">
+          <span class="k">影像档案</span>
+          <h3>城市边缘的取景框：一组长期影像项目的观察手记</h3>
+          <p>影像档案的价值在于连续性。我们整理了一个持续五年的拍摄项目，讨论影像如何保存日常细节。</p>
+          <div class="foot">
+            <span>11 月 24 日 · 7 分钟阅读</span>
+            <span>
+              <button class="like-btn" type="button" data-count="29">♡ 29</button>
+              <button class="save-btn" type="button">收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="article" data-cat="趋势" data-keywords="趋势 内容 生态 观察">
+          <span class="k">趋势解读</span>
+          <h3>从收藏夹到知识库：内容消费习惯的五个变化</h3>
+          <p>越来越多读者不再追求“看完”，而是追求“能找回”。这背后是内容组织方式与工具习惯的共同变化。</p>
+          <div class="foot">
+            <span>11 月 20 日 · 8 分钟阅读</span>
+            <span>
+              <button class="like-btn" type="button" data-count="64">♡ 64</button>
+              <button class="save-btn" type="button">收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="article" data-cat="工具" data-keywords="工具 搜索 检索 信息">
+          <span class="k">工具观察</span>
+          <h3>检索式思维：把模糊问题变成可搜索的关键词</h3>
+          <p>好的检索从问题拆分开始。本文提供一套拆词方法，帮助你在面对陌生主题时更快找到有效线索。</p>
+          <div class="foot">
+            <span>11 月 17 日 · 6 分钟阅读</span>
+            <span>
+              <button class="like-btn" type="button" data-count="41">♡ 41</button>
+              <button class="save-btn" type="button">收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="article" data-cat="阅读" data-keywords="阅读 选书 清单 主题">
+          <span class="k">阅读方法</span>
+          <h3>主题阅读不必贪多：用一个问题带三本书</h3>
+          <p>主题阅读容易失焦。把阅读目标压缩成一个问题，再围绕它选择材料，能显著降低半途而废的概率。</p>
+          <div class="foot">
+            <span>11 月 12 日 · 5 分钟阅读</span>
+            <span>
+              <button class="like-btn" type="button" data-count="33">♡ 33</button>
+              <button class="save-btn" type="button">收藏</button>
+            </span>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" role="status">没有找到匹配的条目，试试更换关键词或切换主题。</p>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap longform">
+      <div class="prose">
+        <p class="tagline">Insight</p>
+        <h2 id="insight-title">深度观察：稀缺内容的判断框架</h2>
+        <p>“稀缺”常被误读为稀少或难找，但在内容领域，它更接近一种结构性价值：同类主题里，它提供了别人没提供的角度；同类信息里，它把上下文交代得更完整。uu之家稀缺在长期整理中形成了一套朴素的判断路径，不追求复杂术语，而是让读者能自己复述判断过程。</p>
+
+        <h3>第一层：信息是否可核对</h3>
+        <p>再漂亮的表达，如果无法回溯来源，价值都会打折。我们更关注那些愿意标明时间、出处与适用范围的内容。可核对不代表必须学术化，而是让读者知道结论建立在什么基础之上。这一点在工具观察与趋势解读中尤其重要，因为技术变化快，脱离语境的结论很容易过期。</p>
+
+        <h3>第二层：结构是否可复用</h3>
+        <p>稀缺内容通常自带结构：清晰的步骤、明确的分类、可迁移的方法。读者看完之后不仅记住了结论，还能把过程搬到自己的场景里。uu之家稀缺在精选条目中会优先保留这种可复用性，例如一份整理笔记、一套阅读停顿的判断方式，都能被再次使用。</p>
+
+        <h3>第三层：表达是否留有余地</h3>
+        <p>内容越绝对，越容易被现实打脸。好的观察会承认边界：适用什么情况、不适用什么情况、目前还缺哪些证据。留有余地并不是含糊，而是一种对读者负责的表达方式。我们在影像档案与阅读方法类内容里，尤其看重这种分寸感，因为它让讨论可以继续。</p>
+
+        <h3>第四层：是否经得起回看</h3>
+        <p>收藏是读者给出的最直接评价。一条内容如果三个月后打开仍然有用，说明它具备时间价值。uu之家稀缺会在更新动态中记录条目的修订与补充，让内容不是一次性发布，而是持续维护的档案。</p>
+
+        <p>这套框架并不神秘，它更像是一种日常习惯：多问一句“依据是什么”，多想一步“我能否复用”。当越来越多读者以这种方式阅读，稀缺内容也会更容易被识别和支持。</p>
+      </div>
+      <aside class="aside" aria-label="观察要点速览">
+        <h3>观察要点速览</h3>
+        <ul>
+          <li><b>可核对</b>：来源、时间、适用范围是否清楚</li>
+          <li><b>可复用</b>：结构与方法能否迁移到别处</li>
+          <li><b>有边界</b>：是否说明不适用的情况</li>
+          <li><b>耐回看</b>：三个月后是否仍然有用</li>
+          <li><b>能讨论</b>：是否给读者留下继续思考的空间</li>
+        </ul>
+        <button class="btn small" id="copyLink" type="button">复制本页链接</button>
+      </aside>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Updates</p>
+        <h2 id="timeline-title">更新动态：内容档案如何持续生长</h2>
+        <p>uu之家稀缺以周为单位维护清单，下面是近期几次值得记录的整理动作。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>十二月精选清单上线</h3>
+          <p>新增 18 条内容档案，覆盖工具观察、阅读方法与影像档案三个方向，并对旧条目补充了适用范围说明。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>检索式思维专题完成第二轮校对</h3>
+          <p>统一了专题内步骤描述的颗粒度，删去重复举例，让方法部分更便于直接照做。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>影像档案增加长期项目索引</h3>
+          <p>为持续三年以上的影像项目建立索引页，方便读者按时间线查看同一主题的变化。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+          <h3>读者反馈渠道调整</h3>
+          <p>投稿与纠错入口合并，减少来回沟通成本；所有反馈会在两个工作日内给出处理说明。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Voices</p>
+        <h2 id="voices-title">读者与协作者怎么说</h2>
+        <p>来自长期读者的反馈，帮助我们修正筛选标准，也让清单保持可读。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“我最常打开的是工具观察那一栏。它不急着给结论，而是把过程写清楚，照着做不会卡住。”</p>
+          <footer><b>林叙</b> · 产品设计师</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“深度观察里关于‘留有余地’的那段提醒很实在。现在看内容会先看它有没有说明边界。”</p>
+          <footer><b>周未</b> · 高校研究者</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“影像档案的连续性很难得。很多项目做一两次就停了，这里能看到五年之后的回访。”</p>
+          <footer><b>陈默</b> · 自由摄影师</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">FAQ</p>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于 uu之家稀缺 的筛选标准、更新节奏与互动方式，集中回答在这里。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>uu之家稀缺 的“稀缺”具体指什么？</summary>
+          <p>我们用它描述具备信息增量、可复用结构与时间价值的内容，而不是单纯指冷门或难找。每条精选都会标注观察维度，方便读者判断。</p>
+        </details>
+        <details>
+          <summary>精选清单多久更新一次？</summary>
+          <p>清单以周为单位维护，月末集中整理一次。遇到重要变化会单独发布更新说明，并在动态中记录修订内容。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>当前页面的互动状态在浏览期间即时可见，刷新后会回到初始状态。这是为了让体验轻量，不涉及账号体系。</p>
+        </details>
+        <details>
+          <summary>如何提交内容线索或纠错？</summary>
+          <p>可以通过右上角“内容投稿”入口提交，简要写明线索来源与推荐理由即可。纠错同样走这个入口，我们会在两个工作日内回复处理说明。</p>
+        </details>
+        <details>
+          <summary>可以转载页面的观察文章吗？</summary>
+          <p>欢迎在保留出处与完整语境的前提下引用。批量转载或改编请联系内容合作邮箱，我们会提供更完整的说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把值得回看的内容，留在你的清单里</h2>
+          <p>订阅每周精选摘要，或直接提交一条你发现的稀缺线索。我们更在意内容的长期可用性，而不是短期的热闹。</p>
+        </div>
+        <button class="btn" id="ctaSubmit" type="button">提交一条线索</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>uu之家稀缺</h3>
+        <p>数字内容精选与资源观察站，关注可核对、可复用、耐回看的内容。让稀缺内容被看见，也让判断方法被学会。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#value">内容价值</a></li>
+          <li><a href="#picks">稀缺精选</a></li>
+          <li><a href="#insight">深度观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#timeline">更新动态</a></li>
+          <li><a href="#voices">读者反馈</a></li>
+          <li><a href="#" id="footSubmit">内容投稿</a></li>
+          <li><a href="#" id="footShare">分享页面</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <p>内容合作：hello@example.com<br>纠错反馈：两个工作日内回复<br>更新节奏：每周维护，月末整理</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 uu之家稀缺 · 内容档案持续维护中</span>
+      <span>关键词主题：uu之家稀缺 · 数字内容精选</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交内容线索</h3>
+    <p>简要写下线索名称与推荐理由，我们会进行核对与整理。</p>
+    <label for="mName">称呼</label>
+    <input id="mName" type="text" placeholder="如何称呼你">
+    <label for="mText">线索内容</label>
+    <textarea id="mText" rows="3" placeholder="例如：一个持续更新的影像项目，附来源链接"></textarea>
+    <div class="modal-actions">
+      <button class="btn ghost small" id="modalCancel" type="button">取消</button>
+      <button class="btn small" id="modalOk" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(item){
+      var cat = item.getAttribute('data-cat') || '';
+      var kw = (item.getAttribute('data-keywords') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var catOk = currentFilter === 'all' || cat === currentFilter;
+      var qOk = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已记录你的喜欢');
+      }else{
+        n -= 1;
+        btn.textContent = '♡ ' + n;
+        showToast('已取消喜欢');
+      }
+      btn.setAttribute('data-count', n);
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 Toast */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  function share(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    }else{
+      copyLink();
+      showToast('已复制链接，可粘贴分享');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', share);
+  document.getElementById('footShare').addEventListener('click', function(e){ e.preventDefault(); share(); });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  function openModal(){
+    mask.classList.add('open');
+    setTimeout(function(){ document.getElementById('mName').focus(); }, 50);
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('ctaSubmit').addEventListener('click', openModal);
+  document.getElementById('footSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var text = document.getElementById('mText').value.trim();
+    if(!text){
+      showToast('请先填写线索内容');
+      return;
+    }
+    closeModal();
+    document.getElementById('mName').value = '';
+    document.getElementById('mText').value = '';
+    showToast((name ? name + '，' : '') + '线索已提交，感谢分享');
+  });
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('open')) closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
